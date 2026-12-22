@@ -1,4 +1,4 @@
 # apnacollege-demo
 this is my first git repository.
 <br>
-Author - Vansh Gaba
+Author - Vansh (berzatto)
